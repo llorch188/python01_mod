@@ -1,7 +1,7 @@
 from servicios.clima import consultar_clima
 
 def main():
-    ciudad = input("Introduce el nombre de una población: ")
+    ciudad = input("Hola Jorge, introduce el nombre de una población: ")
     info = consultar_clima(ciudad)
 
     if info:
